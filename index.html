@@ -1,11 +1,46 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Premios Pacheco 2026</title>
 <style>
-:root{color-scheme:dark;--bg:#160d2b;--gold:#f2d17b;--muted:#c9bdd8}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#422454,var(--bg) 65%);color:#fff8ff;font:16px system-ui;min-height:100vh}main{max-width:760px;margin:auto;padding:24px 16px 60px}.hero,.panel{border:1px solid #63477d;border-radius:22px;background:#241638ef;padding:24px;margin-bottom:18px}.hero{text-align:center;background:linear-gradient(145deg,#402450,#211331)}.crown{font-size:42px}.eyebrow{color:var(--gold);letter-spacing:.18em;font-size:11px;font-weight:800}.hero h1{font:clamp(36px,8vw,54px)/1.02 Georgia,serif;color:#fff0c5;margin:12px}.hero p,.muted{color:var(--muted)}label{display:block;font-weight:700;margin-bottom:8px}select{width:100%;padding:14px;border-radius:12px;border:1px solid #795c91;background:#160f25;color:white;font:inherit;margin-bottom:14px}button{border:0;border-radius:12px;padding:14px 18px;font:700 15px system-ui;cursor:pointer}.primary{width:100%;background:linear-gradient(100deg,#f4d987,#d7ad58);color:#281632}.note{font-size:13px;color:var(--muted);line-height:1.5}.hidden{display:none}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opt{padding:13px;border:1px solid #624a78;border-radius:12px;background:#302044}.opt:has(input:checked){border-color:var(--gold);background:#493457}.opt input{accent-color:#e9c66f}.bar{height:7px;background:#49365d;border-radius:8px;margin:12px 0 20px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#c9a8ff,var(--gold));width:0}.row{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.q{font:26px Georgia,serif;margin:8px 0 18px}.nav{display:flex;gap:10px;margin-top:18px}.nav button{flex:1}.secondary{background:#3b2855;color:white;border:1px solid #74558c}.footer{text-align:center;color:#9888aa;font-size:12px}.admin-link{display:inline-block;margin-top:10px;color:#cdb8e7;text-decoration:underline;cursor:pointer}.admin-box input{width:100%;padding:13px;border-radius:10px;border:1px solid #795c91;background:#160f25;color:white;font:inherit;margin:8px 0 14px}.admin-box button{margin-top:8px}.result-card{border:1px solid #624a78;border-radius:13px;padding:14px;margin:10px 0;background:#302044}.result-line{display:flex;justify-content:space-between;gap:10px;margin:7px 0;color:#eee}.winner{color:#f2d17b;font-weight:800}@media(max-width:480px){.grid{grid-template-columns:1fr}.hero,.panel{padding:19px}}</style></head>
-<body><main><section class="hero"><div class="crown">🏆</div><div class="eyebrow">LA GRAN VOTACIÓN FAMILIAR</div><h1>Premios<br>Pacheco 2026</h1><p>Una noche para celebrar, reírnos y descubrir quién se lleva cada premio. ¡Vota con cariño y buen humor! 💜</p></section>
+:root{color-scheme:dark;--bg:#080808;--gold:#d8b45a;--muted:#c8c0ad;--panel:#141414;--line:#715a2b}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#292319 0%,#11100d 38%,var(--bg) 78%);color:#f7f2e8;font:16px system-ui;min-height:100vh}
+main{max-width:760px;margin:auto;padding:24px 16px 60px}
+.hero,.panel{border:1px solid #6d572d;border-radius:22px;background:linear-gradient(145deg,#191815f5,#0e0e0ef5);padding:24px;margin-bottom:18px;box-shadow:0 12px 34px #0008}
+.hero{text-align:center;background:radial-gradient(ellipse at top,#332a18,#15130f 65%,#0b0b0b);border-color:#a88945}
+.crown{font-size:42px;filter:drop-shadow(0 0 12px #d8b45a66)}
+.eyebrow{color:var(--gold);letter-spacing:.2em;font-size:11px;font-weight:800}
+.hero h1{font:clamp(38px,8vw,58px)/1.02 Georgia,serif;color:#f4dfaa;margin:12px;text-shadow:0 2px 18px #d8b45a22}
+.hero p,.muted{color:var(--muted)}
+label{display:block;font-weight:700;margin-bottom:8px}
+select{width:100%;padding:14px;border-radius:12px;border:1px solid #8b713c;background:#111;color:#f7f2e8;font:inherit;margin-bottom:14px}
+button{border:0;border-radius:12px;padding:14px 18px;font:700 15px system-ui;cursor:pointer}
+.primary{width:100%;background:linear-gradient(105deg,#f1d98f,#c49b43 55%,#e8cb7a);color:#17130b;box-shadow:0 5px 18px #c49b4330}
+.note{font-size:13px;color:var(--muted);line-height:1.5}
+.hidden{display:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{padding:13px;border:1px solid #51452d;border-radius:12px;background:#1b1a17}
+.opt:has(input:checked){border-color:var(--gold);background:#302716;box-shadow:inset 0 0 0 1px #d8b45a55}
+.opt input{accent-color:#d8b45a}
+.bar{height:7px;background:#393124;border-radius:8px;margin:12px 0 20px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#a98437,var(--gold),#f5df9b);width:0}
+.row{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+.q{font:26px Georgia,serif;margin:8px 0 18px;color:#f1dfb5}
+.nav{display:flex;gap:10px;margin-top:18px}
+.nav button{flex:1}
+.secondary{background:#25231e;color:#f3e5c2;border:1px solid #806737}
+.footer{text-align:center;color:#9b927f;font-size:12px}
+.admin-link{display:inline-block;margin-top:10px;color:#e0c47d;text-decoration:underline;cursor:pointer}
+.admin-box input{width:100%;padding:13px;border-radius:10px;border:1px solid #8b713c;background:#111;color:#fff;font:inherit;margin:8px 0 14px}
+.admin-box button{margin-top:8px}
+.result-card{border:1px solid #66532e;border-radius:13px;padding:14px;margin:10px 0;background:#1b1914}
+.result-line{display:flex;justify-content:space-between;gap:10px;margin:7px 0;color:#eee8d9}
+.winner{color:#f2d17b;font-weight:800}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero,.panel{padding:19px}}
+</style></head>
+<body><main><section class="hero"><div class="crown">🏆</div><div class="eyebrow">LA GRAN VOTACIÓN FAMILIAR</div><h1>Premios<br>Pacheco 2026</h1><p>Una noche para celebrar, reírnos y descubrir quién se lleva cada premio. ¡Vota con cariño y buen humor! ✨</p></section>
 <section class="panel" id="intro"><label for="voter">¿Quién eres?</label><select id="voter"><option value="">Selecciona tu nombre</option><option value="Estrella">Estrella</option><option value="Melany">Melany</option><option value="Lupita (Tía)">Lupita (Tía)</option><option value="Lupita (esposa de Juan)">Lupita (esposa de Juan)</option><option value="Pa Chavo">Pa Chavo</option><option value="Álvaro">Álvaro</option><option value="Alvarín">Alvarín</option><option value="Andy">Andy</option><option value="Juan de Dios">Juan de Dios</option><option value="Mar">Mar</option><option value="Salvador">Salvador</option><option value="Joan">Joan</option></select><button class="primary" id="begin">Comenzar votación</button><p class="note">Tus votos se guardan de forma privada. Cada nombre puede enviar una sola boleta. No podrás votarte a ti mismo.</p></section>
 <section class="panel hidden" id="quiz"><div class="row"><span id="who"></span><span id="counter"></span></div><div class="bar"><i id="progress"></i></div><div class="eyebrow" id="number"></div><div class="q" id="question"></div><div class="grid" id="choices"></div><div class="nav"><button class="secondary" id="prev">Atrás</button><button class="primary" id="next">Siguiente</button></div></section>
-<section class="panel hidden" id="finish"><h2>¡Gracias por participar!</h2><p id="saveStatus">Enviando tus votos…</p></section><div class="footer">Premios Pacheco 2026 · Hecho con 💜<br><a class="admin-link" id="adminOpen">Acceso de organización</a></div>
+<section class="panel hidden" id="finish"><h2>¡Gracias por participar!</h2><p id="saveStatus">Enviando tus votos…</p></section><div class="footer">Premios Pacheco 2026 · Hecho con ✨<br><a class="admin-link" id="adminOpen">Acceso de organización</a></div>
 <section class="panel hidden admin-box" id="adminPanel"><h2>Panel privado 🏆</h2><p class="note">Solo la cuenta autorizada puede consultar los resultados.</p><div id="adminLogin"><label for="adminEmail">Correo de organización</label><input id="adminEmail" type="email" value="marlenepachaco@gmail.com" readonly><button class="primary" id="sendMagic">Enviar enlace de acceso</button><p class="note" id="adminMsg">Te enviaremos un enlace de inicio de sesión de un solo uso.</p></div><div id="adminResults" class="hidden"><div class="row"><b id="voteCount"></b><button class="secondary" id="adminLogout">Cerrar sesión</button></div><div id="resultsList"></div></div></section></main>
 <script>
 const SUPABASE_URL="https://ewnkuvvuvznqghsasyxl.supabase.co";
